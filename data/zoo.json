@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1760588255451,
+    "name": "León",
+    "species": "Panthera leo"
+  },
+  {
+    "id": 1760588255452,
+    "name": "Tigresa",
+    "species": "Panthera tigris"
+  },
+  {
+    "id": 1760588255453,
+    "name": "Elefante",
+    "species": "Loxodonta africana"
+  }
+]
